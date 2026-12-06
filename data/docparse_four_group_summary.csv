@@ -1,0 +1,5 @@
+﻿model,pages,text_cer_pct,reference_table_pages,table_structure_exact_pct,false_table_pages,generation_limit_pages
+base,400,21.153,23,13.043,0,14
+lora_epoch1,400,405.11,23,13.043,0,5
+qwen25_contest,400,23.843,23,30.435,1,2
+paddleocr_vl16,400,16.323,23,43.478,3,
